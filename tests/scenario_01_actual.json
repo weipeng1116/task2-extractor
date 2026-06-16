@@ -1,0 +1,36 @@
+[
+  {
+    "agent": "小李",
+    "agent_performance_notes": "服务专业，解决问题高效",
+    "channel": "在线",
+    "conversation_id": "conv_test_scenario_01",
+    "entities": {
+      "addresses": [],
+      "amounts": [],
+      "dates": [
+        "48小时内",
+        "24小时内"
+      ],
+      "order_ids": [
+        "DD20240520-3391"
+      ],
+      "phone_numbers": [],
+      "product_names": []
+    },
+    "is_churned": false,
+    "is_escalated": false,
+    "is_multi_intent": false,
+    "is_resolved": "已解决",
+    "issue_category": "退货退款",
+    "issue_subcategory": "质量问题退款",
+    "quality_flag": "优秀",
+    "requires_followup": false,
+    "resolution_summary": "好的，帮您安排换新加急，预计24小时内发出。退货地址已经短信发给您了，旧机寄回后我",
+    "resolution_type": "换货",
+    "sentiment_trend": "改善",
+    "turn_count": 7,
+    "user_issue_summary": "商品存在质量问题，要求退款",
+    "user_sentiment_end": "满意",
+    "user_sentiment_start": "愤怒"
+  }
+]

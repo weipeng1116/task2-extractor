@@ -1,0 +1,23 @@
+# Build outputs
+build/
+*.exe
+*.o
+*.obj
+*.out
+
+# Generated output
+output/result.json
+output/*.json
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini

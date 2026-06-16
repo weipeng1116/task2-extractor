@@ -1,0 +1,34 @@
+[
+  {
+    "agent": "小王",
+    "agent_performance_notes": "服务专业，解决问题高效",
+    "channel": "在线",
+    "conversation_id": "conv_example_01",
+    "entities": {
+      "addresses": [],
+      "amounts": [],
+      "dates": [],
+      "order_ids": [],
+      "phone_numbers": [],
+      "product_names": [
+        "手机壳",
+        "手机"
+      ]
+    },
+    "is_churned": false,
+    "is_escalated": false,
+    "is_multi_intent": false,
+    "is_resolved": "已解决",
+    "issue_category": "退货退款",
+    "issue_subcategory": "质量问题退款",
+    "quality_flag": "优秀",
+    "requires_followup": false,
+    "resolution_summary": "确认是破损的，我帮您申请退款，退回运费我们承担",
+    "resolution_type": "退款+补偿",
+    "sentiment_trend": "改善",
+    "turn_count": 5,
+    "user_issue_summary": "用户发起退货退款请求",
+    "user_sentiment_end": "满意",
+    "user_sentiment_start": "中性"
+  }
+]

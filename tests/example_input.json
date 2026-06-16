@@ -1,0 +1,14 @@
+[
+  {
+    "id": "conv_example_01",
+    "channel": "在线",
+    "agent": "小王",
+    "turns": [
+      {"role": "user", "content": "我买的手机壳收到是碎的，要退款"},
+      {"role": "agent", "content": "抱歉，请拍照发给我看一下"},
+      {"role": "user", "content": "[已发送图片]"},
+      {"role": "agent", "content": "确认是破损的，我帮您申请退款，退回运费我们承担"},
+      {"role": "user", "content": "好的谢谢"}
+    ]
+  }
+]
